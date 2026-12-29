@@ -1,0 +1,10 @@
+name: fab-live-env
+on:
+  push:
+    branches: ["live-*-env"]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: fab-live-approval
+    steps:
+      - run: echo "fab live approved deployment ${{ github.run_id }}"
